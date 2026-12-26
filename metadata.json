@@ -1,0 +1,6 @@
+{
+  "name": "Nadeen Walid — Web Development Quiz",
+  "description": "اختبار إلكتروني شامل لمادة تطوير الويب مقسم إلى 6 أقسام (HTML, CSS, JavaScript, jQuery, PHP, والامتحانات السابقة) مع شرح فوري لكل إجابة.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
